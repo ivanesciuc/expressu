@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 7 · A pausa</title>
+<meta name="claude:search" content="Página de amostra de um ebook interativo de comunicação em português: o capítulo A pausa, sobre falar em público. O leitor responde perguntas de memória, aposta entre duas frases, vê uma demonstração animada da pausa, marca pausas num texto, cronometra a própria leitura e se avalia numa rubrica. Visual editorial minimalista em tons naturais, com fotos grandes e tipografia gigante. Lembra um web-book, um caderno de exercícios ou um curso online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light !important;
+--bg:#f2f5f0;--ink:#0f241d;--mut:#55645d;
+--line:#d5ddd7;--card:#fbfcfa;--sage:#e1f3e8;
+--moss:#00775a;--emer:#079a70;--btn:#00775a;--onBtn:#ffffff;
+--clay:#b8613d;--clayD:#9a4a2a;
+--deep:#01533f;--onDeep:#eef6f0;
+--glow:radial-gradient(120% 75% at 100% 0%,#b5efca 0%,#61cfa2 14%,#1cb082 30%,#079a70 48%,#01533f 80%);
+--sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:Literata,Georgia,"Times New Roman",serif}
+:root[data-theme]{color-scheme:light !important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.62 var(--serif);overflow-x:clip;hyphens:auto}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,button,input,label,legend,.sans,figcaption,nav,small{font-family:var(--sans)}
+h1,h2,h3{hyphens:manual;margin:0}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--emer);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(64px,9vw,136px)}
+.k{font:500 14px/1.35 var(--sans);color:var(--mut);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.k b{color:var(--ink);font-weight:600}
+h2{font-weight:600;font-size:clamp(42px,6.6vw,92px);line-height:.96;letter-spacing:-.035em;margin-bottom:28px;max-width:14ch}
+h3{font-weight:600;font-size:22px;line-height:1.2;letter-spacing:-.01em}
+.lede{font-size:clamp(20px,2vw,24px);line-height:1.45;max-width:40ch}
+.small{font:400 15px/1.5 var(--sans);color:var(--mut)}
+button{font:600 16px/1 var(--sans);cursor:pointer;color:inherit}
+.btn{min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent}
+.btn.solid{background:var(--btn);border-color:var(--btn);color:var(--onBtn)}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seal{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:600 13px/1.3 var(--sans);hyphens:none;padding:7px 14px 7px 10px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.seal svg{width:16px;height:16px;flex:none}
+.seal.ok,.seal.craft{color:var(--moss)}
+.seal span{color:var(--ink);font-weight:500}
+
+/* topo */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;font:500 14px/1.2 var(--sans)}
+.top .wrap span:last-child{color:var(--mut)}
+#prog{position:absolute;left:0;right:0;bottom:-1px;height:2px}
+#prog i{display:block;height:100%;width:0;background:var(--emer)}
+.note{font:400 13px/1.4 var(--sans);color:var(--mut);padding-top:14px}
+
+/* abertura */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:end;padding-block:clamp(28px,5vw,72px) clamp(56px,7vw,104px)}
+h1{font-weight:600;font-size:clamp(92px,16vw,232px);line-height:.84;letter-spacing:-.055em;margin:6px 0 30px;margin-left:-.04em}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;font:500 14px/1.3 var(--sans);color:var(--mut);margin:30px 0 34px;padding-top:22px;border-top:1px solid var(--line)}
+.meta b{display:block;font-size:30px;line-height:1.1;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.goals{list-style:none;margin:0;padding:0;display:grid;gap:12px;font:400 17px/1.4 var(--sans)}
+.goals li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start}
+.goals svg{width:22px;height:22px;color:var(--moss);margin-top:1px}
+.hero figure{margin:0}
+.hero img{width:100%;aspect-ratio:4/5;max-height:78vh;object-fit:cover;object-position:64% 50%;border-radius:6px}
+figcaption{font:400 14px/1.45 var(--sans);color:var(--mut);margin-top:12px;max-width:46ch}
+
+/* mapa */
+.map{list-style:none;display:flex;margin:0;padding:0 0 6px;overflow-x:auto;gap:4px}
+.map li{flex:1 0 132px;border-top:3px solid var(--line);padding-top:12px;font:500 14px/1.3 var(--sans);color:var(--mut)}
+.map li small{display:block;font-size:13px;font-weight:400;margin-bottom:2px}
+.map .done{border-color:var(--moss);color:var(--ink)}
+.map .now{border-color:var(--emer);color:var(--ink);font-weight:600}
+
+/* aquecimento */
+.sage{background:var(--sage)}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:44px}
+.head p{margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+.recall{background:var(--card);border-radius:8px;padding:28px 26px 24px;display:flex;flex-direction:column;gap:18px;min-height:250px}
+.recall .q{font:600 25px/1.18 var(--sans);letter-spacing:-.015em;margin:0}
+.recall small{color:var(--mut);font-size:14px}
+.recall button{margin-top:auto;align-self:flex-start;min-height:44px;padding:0;border:0;background:none;border-bottom:1.5px solid currentColor;border-radius:0}
+.recall .ans{margin:0;font-size:17px;line-height:1.5;border-left:3px solid var(--moss);padding-left:14px}
+
+/* silêncio */
+.still{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--deep);color:var(--onDeep);padding:0}
+.still .txt{padding:clamp(48px,7vw,104px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;background:var(--glow)}
+.big{font:600 clamp(150px,25vw,380px)/.78 var(--sans);letter-spacing:-.06em;margin:0 0 36px -.05em}
+.still p{font-size:clamp(20px,2vw,25px);line-height:1.45;max-width:30ch}
+.still .seal{background:rgba(1,61,49,.35);border-color:rgba(238,246,240,.3);color:#b5efca;align-self:flex-start}
+.still .seal span{color:var(--onDeep)}
+.still img{width:100%;height:100%;min-height:520px;object-fit:cover}
+
+/* aposta */
+.bet{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.bet img{border-radius:6px;aspect-ratio:1;object-fit:cover;object-position:72% 50%;margin-top:28px}
+.opts{display:grid;gap:14px}
+.opt{text-align:left;width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:26px 26px 24px;font:500 clamp(21px,2.3vw,28px)/1.3 var(--sans);letter-spacing:-.01em}
+.opt small{display:block;font:600 13px/1 var(--sans);color:var(--mut);margin-bottom:14px;letter-spacing:0}
+.opt:hover{border-color:var(--ink)}
+.opt[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.pz{color:var(--clay);font-weight:700;padding:0 .2em}
+.res{margin-top:18px;padding:22px 24px;background:var(--sage);border-radius:8px}
+.res h3{margin-bottom:8px}
+.res p{margin:0}
+
+/* conceito */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,44px);border-top:1px solid var(--line);padding-top:36px;margin-top:12px}
+.three b{display:block;font:600 clamp(52px,6.4vw,88px)/.9 var(--sans);letter-spacing:-.045em;margin-bottom:18px}
+.three h3{margin-bottom:8px}
+.three p{font-size:17px;margin:0}
+.three div:nth-child(2) b{color:var(--emer)}
+.wave{margin-top:clamp(44px,6vw,76px);display:grid;grid-template-columns:minmax(0,46fr) minmax(0,17fr) minmax(0,26fr);gap:0 10px}
+.bars{height:140px;display:flex;align-items:center;gap:2px}
+.bars i{flex:1;background:var(--ink);border-radius:2px;opacity:.85}
+.gap{height:140px;border-radius:6px;background:color-mix(in srgb,var(--clay) 9%,transparent);border:1.5px dashed var(--clay);display:grid;place-items:center;font:600 14px/1.2 var(--sans);color:var(--clayD);text-align:center;padding:6px}
+.wave p{font:500 15px/1.35 var(--sans);margin:12px 0 0;color:var(--mut)}
+.wave p b{color:var(--ink);font-weight:600}
+
+/* demonstração */
+.demo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:start}
+.stage{background:var(--card);border-radius:10px;padding:clamp(24px,4vw,44px);margin-top:28px}
+#say{font:600 clamp(32px,4.6vw,60px)/1.12 var(--sans);letter-spacing:-.03em;margin:0 0 30px;min-height:2.3em;hyphens:manual}
+#say span{color:var(--line);transition:color .15s}
+#say .on{color:var(--emer)}#say .done{color:var(--ink)}
+.meter{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;font:500 14px/1 var(--sans);color:var(--mut)}
+.meter div{height:10px;border-radius:99px;background:var(--sage);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--clay)}
+#secs{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600;min-width:4.2em;text-align:right}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.vid{margin:0;position:relative}
+.vid .frame{position:relative;border-radius:8px;overflow:hidden}
+.vid img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 58%}
+.vid .tag{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(18,22,19,.78);color:#eef1e8;border-radius:8px;padding:14px 16px;font:500 14px/1.35 var(--sans);display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center}
+.vid .tag svg{width:40px;height:40px}
+.vid .tag b{display:block;font-size:16px}
+
+/* prática */
+.practice{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.para{background:var(--card);border-radius:10px;padding:clamp(22px,3.5vw,40px);font:400 clamp(20px,2.1vw,24px)/1.9 var(--serif)}
+.para button{font:inherit;line-height:inherit;border:0;background:none;padding:2px 1px;border-radius:4px;cursor:pointer;min-height:40px}
+.para button:hover{background:var(--sage)}
+.para button.mk::after{content:"‖";color:var(--clay);font:700 .95em var(--sans);padding:0 .28em}
+.para button.hint{box-shadow:inset 0 -3px 0 var(--clay)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:18px;font:500 15px/1.3 var(--sans);color:var(--mut)}
+.linkbtn{border:0;background:none;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+.timer{background:var(--deep);color:var(--onDeep);border-radius:10px;padding:clamp(24px,3vw,36px)}
+.timer .clock{font:600 clamp(72px,9vw,124px)/.9 var(--sans);letter-spacing:-.05em;font-variant-numeric:tabular-nums;margin:6px 0 10px}
+.timer .small{color:#b9cfc4}
+.timer .btn{border-color:var(--onDeep)}
+.timer .btn.solid{background:var(--onDeep);border-color:var(--onDeep);color:#0f241d}
+#verdict{min-height:3em;margin:16px 0 0;font:500 16px/1.4 var(--sans)}
+
+/* grave-se */
+.rec{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:22px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;font-size:18px}
+.steps li::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font:600 17px/1 var(--sans)}
+.steps b{font-family:var(--sans);display:block;font-size:19px;margin-bottom:2px}
+.rubric{background:var(--card);border-radius:10px;padding:clamp(20px,3vw,34px)}
+.rubric fieldset{border:0;border-bottom:1px solid var(--line);margin:0;padding:0 0 20px;margin-bottom:20px}
+.rubric legend{font:600 18px/1.35 var(--sans);padding:0;margin-bottom:14px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:grid;place-items:center;min-height:46px;border-radius:8px;border:1.5px solid var(--line);font:500 15px/1 var(--sans)}
+.seg input:checked+span{background:var(--btn);color:var(--onBtn);border-color:var(--btn)}
+.seg input:focus-visible+span{outline:3px solid var(--emer);outline-offset:2px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;font:500 15px/1.4 var(--sans);color:var(--mut)}
+.score b{font:600 54px/1 var(--sans);color:var(--ink);letter-spacing:-.04em}
+.rec .pic{margin-top:36px}
+.rec .pic img{border-radius:6px;aspect-ratio:3/2;object-fit:cover}
+
+/* missão */
+.mission{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.mission img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;width:100%}
+.plan{font:400 clamp(22px,2.4vw,30px)/1.7 var(--serif);margin:8px 0 30px}
+.plan input{font:600 .82em var(--sans);color:var(--moss);background:transparent;border:0;border-bottom:2px solid var(--emer);padding:2px 4px;width:18ch;max-width:100%;border-radius:0}
+.plan input::placeholder{color:var(--mut);font-weight:500}
+.scale{display:grid;gap:18px;background:var(--card);border-radius:10px;padding:24px}
+.scale label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;font:600 16px/1.3 var(--sans)}
+.scale output{font:600 28px/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--emer)}
+.scale input{grid-column:1/-1;width:100%;accent-color:var(--emer);height:32px}
+
+/* fechamento */
+.close{background:radial-gradient(60% 75% at 100% 0%,color-mix(in srgb,#61cfa2 38%,transparent),transparent 72%),var(--sage);color:var(--ink)}
+.close .k{color:var(--mut)}
+.close .k b{color:var(--ink)}
+.close h2{color:var(--ink)}
+.closegrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+textarea{width:100%;min-height:190px;font:400 18px/1.6 var(--serif);color:var(--ink);background:var(--card);border:0;border-radius:10px;padding:20px;resize:vertical}
+.close .btn{border-color:var(--ink);margin-top:14px}
+.sum{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.sum li{font:500 clamp(20px,2vw,24px)/1.35 var(--sans);padding:18px 0;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{font:500 14px/1 var(--sans);padding:11px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);background:var(--card)}
+.next{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:clamp(56px,8vw,110px);padding-top:30px;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent);text-decoration:none}
+.next span{font:500 14px/1.3 var(--sans);color:var(--mut)}
+.next b{display:block;font:600 clamp(36px,5vw,64px)/1 var(--sans);letter-spacing:-.035em;color:var(--ink);margin-top:8px}
+.next svg{width:56px;height:56px;flex:none;color:var(--moss)}
+
+footer{padding-block:48px 64px;font:400 14px/1.6 var(--sans);color:var(--mut)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+footer p{max-width:none;margin:0 0 6px}
+footer h3{font-size:15px;color:var(--ink);margin-bottom:10px}
+
+@media (max-width:900px){
+.hero,.head,.bet,.demo,.practice,.rec,.mission,.closegrid,footer .wrap{grid-template-columns:minmax(0,1fr)}
+.hero figure{order:-1}
+.hero img{aspect-ratio:4/3}
+.still{grid-template-columns:minmax(0,1fr)}
+.still img{min-height:0;height:62vh}
+.three{grid-template-columns:minmax(0,1fr)}
+.bet img{aspect-ratio:16/10;margin-top:8px}
+.vid img{aspect-ratio:16/10}
+.mission img{aspect-ratio:4/3}
+}
+@media (max-width:560px){
+.map{gap:3px;overflow:visible}
+.map li{flex:1 1 0;min-width:0;font-size:0}
+.map li small{font-size:0;margin:0}
+.map li.now{flex:0 0 auto;font-size:14px}
+.map li.now small{font-size:13px;margin-bottom:2px}
+.wave{grid-template-columns:minmax(0,1fr)}
+.gap{height:64px}
+.bars{height:90px}
+}
+/* papel (PDF e impressão) */
+.po,.pi{display:none}
+@page{size:A4;margin:0}
+@media print{
+:root{color-scheme:light;--ph:1559px}
+html,body{background:var(--bg)}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{counter-reset:pg}
+.top,.so,.recall button,.tools,.meter,.stage .row,#stat,#clock,.timer .row,#verdict,.score,#cmp,.scale input,.scale output{display:none!important}
+.po{display:block}.pi{display:inline}
+.flip{transform:rotate(180deg)}
+.pg{counter-increment:pg;height:var(--ph);overflow:hidden;break-after:page;break-inside:avoid;position:relative;display:flex;flex-direction:column;justify-content:center;padding-bottom:64px}
+.pg::after{content:counter(pg) "   ·   Capítulo 7 · A pausa";position:absolute;left:max(5vw,16px);bottom:38px;font:500 12px/1 var(--sans);letter-spacing:.02em;color:var(--mut);white-space:pre}
+.wrap>.pg::after{left:0}
+.still.pg::after{color:#b9c4b8}
+section{padding-block:72px}
+.p1{justify-content:space-between;padding-top:8px}
+.hero{padding-block:24px 40px}
+.hero img{max-height:none;aspect-ratio:3/4}
+.recall{min-height:440px}
+.pair{justify-content:space-evenly}
+.pair>section{padding-block:0}
+.close.pg{height:calc(var(--ph) - 220px);break-after:auto}
+footer{height:220px;overflow:hidden;padding-block:44px 0}
+.recall .ans{display:block!important;transform:rotate(180deg);margin-top:auto;font-size:15px;line-height:1.45;color:var(--mut);border:0;border-bottom:1px dashed var(--line);padding:0 0 12px}
+.recall .ans::before{content:"Resposta: ";font:600 14px var(--sans);color:var(--ink)}
+.still{display:grid;padding:0}
+.still img{min-height:0;height:var(--ph)}
+.still .txt{padding-bottom:110px}
+.res{display:block!important;transform:rotate(180deg)}
+#say span:nth-child(6)::after{content:"‖";color:var(--clay);padding-left:.3em}
+#say{min-height:0}
+.sug{font:400 15px/1.45 var(--sans);color:var(--mut);margin-top:16px}
+.timer .pclock{font:600 50px/.9 var(--sans);letter-spacing:-.04em;white-space:nowrap;margin:10px 0 14px}
+.wl{display:flex!important;align-items:flex-end;gap:10px;font:500 16px/1 var(--sans);margin-top:22px}
+.wl i{flex:1;border-bottom:1.5px solid rgba(238,241,232,.55);height:1.3em}
+.ptotal{display:flex!important;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:15px;margin:4px 0 0}
+.ptotal span{color:var(--ink);font-weight:600}
+.ptotal i{display:inline-block;width:56px;border-bottom:1.5px solid var(--ink);margin:0 6px}
+.plan input{width:15ch!important}
+.plan input::placeholder{color:#b3b0a6}
+.scale .dots{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.dots i{font-style:normal;width:30px;height:30px;border:1.5px solid var(--line);border-radius:50%;display:grid;place-items:center;font:500 13px/1 var(--sans);color:var(--mut)}
+#sumbox{display:block!important;transform:rotate(180deg)}
+textarea{background:var(--card)}
+.next{margin-top:56px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap"><span>Ebook de comunicação</span><span>Capítulo 7 de 18 · A pausa</span></div>
+  <div id="prog"><i></i></div>
+</header>
+
+<main>
+<div class="wrap pg p1">
+  <p class="note">Amostra de design: textos, exercícios e fotos são exemplos para avaliar o visual.</p>
+
+  <section class="hero" aria-labelledby="t1">
+    <div>
+      <p class="k">Parte 4 · <b>Falar em público</b></p>
+      <h1 id="t1">A pausa</h1>
+      <p class="lede">O silêncio de dois segundos que faz a plateia se inclinar para ouvir o que vem depois.</p>
+      <div class="meta">
+        <span><b>15 min</b>de leitura</span>
+        <span><b>12 min</b>de prática</span>
+        <span><b>5</b>exercícios</span>
+      </div>
+      <ul class="goals" aria-label="Ao final do capítulo, você vai conseguir">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Fazer uma pausa de 1 a 2 segundos antes da sua ideia principal.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Trocar o "é…", o "tipo" e o "né" por silêncio.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Marcar as pausas no roteiro antes de falar.</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/plateia.webp" width="2000" height="1333" alt="Plateia vista de trás, atenta a um palestrante no púlpito. As cabeças estão voltadas para ele, esperando a próxima frase." fetchpriority="high">
+      <figcaption>A plateia não sente falta das palavras que você deixa de dizer. Sente falta de tempo para pensar no que você disse.</figcaption>
+    </figure>
+  </section>
+
+  <nav aria-label="Sua jornada no livro">
+    <ol class="map">
+      <li class="done"><small>Início</small>Comece aqui</li>
+      <li class="done"><small>Parte 1</small>A mensagem</li>
+      <li class="done"><small>Parte 2</small>Histórias</li>
+      <li class="done"><small>Parte 3</small>Escrever claro</li>
+      <li class="now" aria-current="step"><small>Parte 4 · você está aqui</small>Falar em público</li>
+      <li><small>Parte 5</small>Situações reais</li>
+      <li><small>Final</small>Desafio final</li>
+    </ol>
+  </nav>
+</div>
+
+<section class="sage pg" aria-labelledby="t2">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="k">Aquecimento · <b>2 min</b></p>
+        <h2 id="t2">Antes de começar, puxe da memória.</h2>
+      </div>
+      <div>
+        <p class="lede" style="font-size:19px">Três perguntas dos capítulos anteriores. Responda de cabeça e só depois <span class="so">toque para conferir.</span><span class="pi">vire o livro para conferir.</span></p>
+        <p style="margin-top:18px"><span class="seal ok"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1 2.5 3.2v4.1c0 3.3 2.3 6.3 5.5 7.2 3.2-.9 5.5-3.9 5.5-7.2V3.2z"/></svg>Comprovado<span>· testar a memória fixa mais do que reler</span></span></p>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="recall"><small>Capítulo 1</small><p class="q">O que é a linha-mestra de uma fala?</p><button type="button" aria-expanded="false" aria-controls="a1">Mostrar resposta</button><p class="ans" id="a1" hidden>A única ideia que a plateia deve levar para casa. Todo o resto existe para sustentá-la.</p></div>
+      <div class="recall"><small>Capítulo 5</small><p class="q">Quais são as duas frentes para lidar com o medo de falar?</p><button type="button" aria-expanded="false" aria-controls="a2">Mostrar resposta</button><p class="ans" id="a2" hidden>Os sintomas na hora (respiração, foco na plateia) e as fontes do medo, como a voz interna que diz "vão me julgar".</p></div>
+      <div class="recall"><small>Capítulo 6</small><p class="q">Por que soltar o ar devagar acalma antes de falar?</p><button type="button" aria-expanded="false" aria-controls="a3">Mostrar resposta</button><p class="ans" id="a3" hidden>Uma expiração mais longa que a inspiração desacelera o corpo. E você chega à primeira frase com fôlego.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="still pg" aria-labelledby="t3">
+  <div class="txt">
+    <p class="k" style="color:#b9cfc4">A ideia do capítulo</p>
+    <h2 id="t3" class="big">2 s</h2>
+    <p>É o tempo de uma boa pausa antes da ideia principal. Para quem fala, parece uma eternidade. Para quem ouve, é o tempo exato de pensar.</p>
+    <span class="seal craft"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5 9.8 6h4.7l-3.8 2.8 1.5 4.7L8 10.6l-4.2 2.9 1.5-4.7L1.5 6h4.7z"/></svg>Sabedoria de ofício<span>· regra prática de professores de oratória, não um número medido em pesquisa</span></span>
+  </div>
+  <img src="img/lago.webp" width="1400" height="1867" alt="Lago calmo sob névoa, com pássaros pousados na água e uma faixa de palmeiras ao fundo." loading="lazy">
+</section>
+
+<div class="wrap">
+  <section class="pg" aria-labelledby="t4">
+    <div class="bet">
+      <div>
+        <p class="k">Aposte · <b>1 min</b></p>
+        <h2 id="t4">Qual versão prende mais?</h2>
+        <p>Leia as duas em voz alta, se puder. <span class="so">Depois escolha antes de ler a explicação.</span><span class="pi">Circule sua aposta e só depois vire o livro para ler a explicação.</span></p>
+        <img src="img/lata.webp" width="960" height="640" alt="Pessoa falando animada num telefone de lata com barbante." loading="lazy">
+      </div>
+      <div>
+        <div class="opts" role="group" aria-label="Escolha uma versão">
+          <button class="opt" type="button" data-v="a" aria-pressed="false"><small>Versão A</small>O problema não era o preço era a confiança e foi isso que mudou tudo para a nossa equipe.</button>
+          <button class="opt" type="button" data-v="b" aria-pressed="false"><small>Versão B</small>O problema não era o preço. <span class="pz" aria-label="pausa">‖</span> Era a confiança.</button>
+        </div>
+        <div class="res" id="betres" hidden aria-live="polite">
+          <h3 id="betverdict">A mais forte é a versão B.</h3>
+          <p>A versão B corta o que sobra e abre um silêncio antes da virada. Nesse instante, a plateia tenta adivinhar a resposta. Quando ela chega, encaixa numa pergunta que já estava aberta. Na versão A, a ideia principal se afoga no meio da frase.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pg pair">
+  <section aria-labelledby="t5" style="padding-top:0">
+    <p class="k">Conceito em uma página</p>
+    <h2 id="t5">Três pausas, três funções.</h2>
+    <div class="three">
+      <div><b>0,5 s</b><h3>Pausa de respiração</h3><p>Entre uma frase e outra. Você recarrega o ar, e a plateia acompanha o raciocínio.</p></div>
+      <div><b>1–2 s</b><h3>Pausa de ênfase</h3><p>Logo antes da ideia principal, ou logo depois dela. É a pausa que este capítulo treina.</p></div>
+      <div><b>2–3 s</b><h3>Pausa de transição</h3><p>Entre as partes da fala. Avisa, sem palavras, que vem um assunto novo.</p></div>
+    </div>
+    <div class="wave" role="img" aria-label="Desenho do som de uma frase: uma faixa de fala, um intervalo de dois segundos de silêncio marcado como pausa de ênfase e, depois, a frase final.">
+      <div><div class="bars" id="w1"></div><p><b>"O problema não era o preço."</b></p></div>
+      <div><div class="gap">pausa de ênfase<br>2 s</div><p>silêncio</p></div>
+      <div><div class="bars" id="w2"></div><p><b>"Era a confiança."</b></p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t6" style="padding-top:0">
+    <div class="demo">
+      <div>
+        <p class="k">Demonstração · <b>1 min</b></p>
+        <h2 id="t6">Ouça com os olhos.</h2>
+        <p class="so">Toque as duas versões e compare o ritmo. As palavras acendem na velocidade de uma fala tranquila.</p><p class="po">No livro digital, você ouve e vê as duas versões. No papel, leia a frase em voz alta e conte "um, dois" em silêncio na marca ‖.</p>
+        <div class="stage">
+          <p id="say" aria-hidden="true"></p>
+          <div class="meter"><span>silêncio</span><div><i></i></div><span id="secs">0,0 s</span></div>
+          <div class="row">
+            <button class="btn" type="button" id="p0">Tocar sem pausa</button>
+            <button class="btn solid" type="button" id="p1">Tocar com pausa</button>
+          </div>
+          <p class="small" id="stat" aria-live="polite" style="margin:18px 0 0"></p>
+        </div>
+      </div>
+      <figure class="vid">
+        <div class="frame">
+          <img src="img/palco.webp" width="1300" height="1733" alt="Palco vazio com um banquinho laranja e um microfone no pedestal, iluminado de cima." loading="lazy">
+          <div class="tag"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 13v14l11-7z" fill="currentColor"/></svg><span><b>Vídeo 7.1 · A pausa estratégica</b>1 min 30 s · com legendas</span></div>
+        </div>
+        <figcaption>Nesta amostra, a foto ocupa o lugar do vídeo. No livro, uma pessoa real demonstra a mesma frase com e sem pausa. Repare no olhar durante o silêncio.</figcaption>
+      </figure>
+    </div>
+  </section>
+  </div>
+</div>
+
+<section class="sage pg" aria-labelledby="t7">
+  <div class="wrap">
+    <p class="k">Faça agora · <b>3 min</b></p>
+    <h2 id="t7">Marque as pausas. Depois, leia em voz alta.</h2>
+    <div class="practice">
+      <div>
+        <p class="so">Toque na palavra depois da qual você faria uma pausa. Toque de novo para desfazer.</p><p class="po">Com um lápis, desenhe um ‖ depois de cada palavra em que você faria uma pausa.</p>
+        <div class="para" id="para"></div>
+        <p class="po flip sug">Sugestão de pausas: depois de "ensaiado", "coisa:", "dizer" e "mim".</p>
+        <div class="tools"><span id="count">Nenhuma pausa marcada</span><button class="linkbtn" type="button" id="hint">Ver uma sugestão</button><button class="linkbtn" type="button" id="clr">Limpar</button></div>
+      </div>
+      <div class="timer">
+        <p class="small" style="margin:0">Cronômetro de leitura</p>
+        <div class="clock" id="clock">0,0</div>
+        <div class="po clock pclock">22–35 s</div>
+        <p class="small so">Meta: entre 22 e 35 segundos, contando as pausas.</p>
+        <p class="small po">É a meta, contando as pausas. Cronometre no celular e anote:</p>
+        <div class="po wl"><span>1ª leitura</span><i></i><span>s</span></div>
+        <div class="po wl"><span>2ª leitura</span><i></i><span>s</span></div>
+        <div class="row" style="margin-top:18px">
+          <button class="btn solid" type="button" id="go">Começar</button>
+          <button class="btn" type="button" id="rst">Zerar</button>
+        </div>
+        <p id="verdict" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="pg" aria-labelledby="t8">
+    <div class="rec">
+      <div>
+        <p class="k">Grave-se · <b>10 min</b></p>
+        <h2 id="t8">60 segundos, uma câmera e nenhuma plateia.</h2>
+        <ol class="steps">
+          <li><span><b>Grave</b>Conte no celular algo que aconteceu nesta semana, em 60 segundos, com uma pausa antes do desfecho.</span></li>
+          <li><span><b>Assista</b>Veja a gravação uma vez e dê sua nota na rubrica ao lado.</span></li>
+          <li><span><b>Ajuste e regrave</b>Escolha o critério com a nota mais baixa e grave de novo, mudando só ele.</span></li>
+        </ol>
+        <div class="pic">
+          <img src="img/conversa.webp" width="960" height="640" alt="Duas pessoas conversando sentadas lado a lado num balcão junto a uma janela grande." loading="lazy">
+          <figcaption>Prefere companhia? Troque a gravação com um parceiro de prática e preencham a rubrica um do outro.</figcaption>
+        </div>
+      </div>
+      <form class="rubric" id="rub" aria-labelledby="rubt">
+        <h3 id="rubt" style="margin-bottom:22px">Rubrica da pausa</h3>
+        <fieldset><legend>Faço uma pausa de pelo menos 1 segundo antes da ideia principal.</legend>
+          <div class="seg"><label><input type="radio" name="r1" value="0"><span>Nunca</span></label><label><input type="radio" name="r1" value="1"><span>Às vezes</span></label><label><input type="radio" name="r1" value="2"><span>Sempre</span></label></div></fieldset>
+        <fieldset><legend>Nas pausas, fico em silêncio, sem "é…", "tipo" ou "né".</legend>
+          <div class="seg"><label><input type="radio" name="r2" value="0"><span>Nunca</span></label><label><input type="radio" name="r2" value="1"><span>Às vezes</span></label><label><input type="radio" name="r2" value="2"><span>Sempre</span></label></div></fieldset>
+        <fieldset><legend>Durante o silêncio, olho para a câmera ou para a plateia.</legend>
+          <div class="seg"><label><input type="radio" name="r3" value="0"><span>Nunca</span></label><label><input type="radio" name="r3" value="1"><span>Às vezes</span></label><label><input type="radio" name="r3" value="2"><span>Sempre</span></label></div></fieldset>
+        <div class="score"><b id="sc">–</b><span id="sct">Marque os três critérios para ver sua nota.</span></div>
+        <p class="po small ptotal">Nunca = 0 · Às vezes = 1 · Sempre = 2<span>Total: <i></i> de 6</span></p>
+        <p class="small" style="margin:16px 0 0">A gravação fica só no seu celular.<span class="so"> A nota fica salva neste aparelho.</span></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="pg" aria-labelledby="t9" style="padding-top:0">
+    <div class="mission">
+      <img src="img/amigos.webp" width="960" height="640" alt="Três amigos sentados de costas num deque à beira de um lago, conversando, com uma floresta ao fundo." loading="lazy">
+      <div>
+        <p class="k">Missão da semana</p>
+        <h2 id="t9">Leve a pausa para a vida real.</h2>
+        <p class="plan">Quando eu <input id="m1" aria-label="Situação" placeholder="contar uma novidade"> vou fazer uma pausa antes de <input id="m2" aria-label="Momento da pausa" placeholder="dizer o principal">.</p>
+        <div class="scale">
+          <p class="small" style="margin:0">Degrau da escada: conte uma história curta para duas ou três pessoas. Dê uma nota para sua ansiedade, de 0 a 10.</p>
+          <label for="s1">Antes de contar<output id="o1" for="s1">5</output><input type="range" id="s1" min="0" max="10" value="5"></label>
+          <label for="s2">Depois de contar<output id="o2" for="s2">5</output><input type="range" id="s2" min="0" max="10" value="5"></label>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="close pg" aria-labelledby="t10">
+  <div class="wrap">
+    <p class="k">Fechamento · <b>3 min</b></p>
+    <h2 id="t10">Feche o capítulo de memória.</h2>
+    <div class="closegrid">
+      <div>
+        <p style="font-size:19px"><span class="so">Sem rolar a página para cima:</span><span class="pi">Sem voltar as páginas:</span> o que você leva deste capítulo? Escreva em três linhas.</p>
+        <label for="sumtxt" class="small" style="display:block;margin-bottom:8px">Seu resumo</label>
+        <textarea id="sumtxt" placeholder="1. &#10;2. &#10;3. "></textarea>
+        <button class="btn" type="button" id="cmp" aria-expanded="false" aria-controls="sumbox">Comparar com o resumo do livro</button>
+      </div>
+      <div id="sumbox" hidden>
+        <p class="po small" style="margin-bottom:6px">Resumo do livro</p>
+        <ul class="sum">
+          <li>A pausa de ênfase vem logo antes da ideia principal e dura de 1 a 2 segundos.</li>
+          <li>Silêncio no lugar de "é…", "tipo" e "né" soa como segurança, não como esquecimento.</li>
+          <li>Pausa boa se planeja: marque no roteiro, ensaie e confira na gravação.</li>
+        </ul>
+        <p class="small" style="margin-top:24px">Próximas revisões deste capítulo</p>
+        <div class="chips"><span>Amanhã</span><span>Em 1 semana</span><span>Em 1 mês</span></div>
+      </div>
+    </div>
+    <a class="next" href="#t1">
+      <div><span>Próximo · Capítulo 8</span><b>Corpo e olhar</b></div>
+      <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="28" cy="28" r="27"/><path d="M20 28h16m-6-7 7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Selos de evidência</h3>
+      <p>Comprovado: várias pesquisas confirmam. Promissor: poucos estudos, bons sinais. Sabedoria de ofício: prática consagrada de professores e oradores. Mito: popular, mas refutado.</p>
+    </div>
+    <div>
+      <h3>Fotos</h3>
+      <p>Todas em domínio público (CC0), encontradas pelo Openverse. Plateia: Guste Cibulskyte. Lago: shivaniiydv. Palco: Topher (WordPress Photos). Microfone de lata: Ryan McGuire. Conversa: Matthew Henry. Amigos no lago: Elliott Chau (StockSnap).</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem('ebk7:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ebk7:'+k,JSON.stringify(v))}catch(e){}}};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt=n=>n.toFixed(1).replace('.',',');
+
+const pbar=$('#prog i');let ticking=false;
+const prog=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;pbar.style.width=(max>0?h.scrollTop/max*100:0)+'%';ticking=false};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(prog)}},{passive:true});prog();
+
+$$('.recall button').forEach(b=>b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));document.getElementById(b.getAttribute('aria-controls')).hidden=open;b.textContent=open?'Mostrar resposta':'Esconder resposta'}));
+
+const opts=$$('.opt');
+const bet=v=>{opts.forEach(o=>o.setAttribute('aria-pressed',String(o.dataset.v===v)));$('#betres').hidden=false;$('#betverdict').textContent=v==='b'?'Boa aposta: a versão B.':'Quase todo mundo começa pela A. A mais forte é a B.'};
+opts.forEach(o=>o.addEventListener('click',()=>{bet(o.dataset.v);store.set('bet',o.dataset.v)}));
+const savedBet=store.get('bet',null);if(savedBet)bet(savedBet);
+
+const fill=(el,n,seed)=>{el.innerHTML=Array.from({length:n},(_,i)=>{const e=Math.min(1,i/3,(n-1-i)/3);const h=(22+Math.abs(Math.sin(i*1.9+seed)*.55+Math.sin(i*.41+seed*2)*.45)*78)*(.35+.65*e);return '<i style="height:'+Math.max(6,Math.min(100,h)).toFixed(0)+'%"></i>'}).join('')};
+fill($('#w1'),46,1.3);fill($('#w2'),24,4.1);
+
+const words=['O','problema','não','era','o','preço.','Era','a','confiança.'];
+$('#say').innerHTML=words.map(w=>'<span>'+w+'</span> ').join('');
+const spans=$$('#say span'),meter=$('.meter i'),secs=$('#secs');let timers=[];
+const stop=()=>{timers.forEach(clearTimeout);timers=[]};
+const play=withPause=>{
+  stop();spans.forEach(s=>s.className='');meter.style.transition='none';meter.style.width='0%';secs.textContent='0,0 s';
+  $('#stat').textContent=withPause?'Tocando a versão com pausa.':'Tocando a versão sem pausa.';
+  const step=reduced?250:400;let t=0;
+  spans.forEach((s,i)=>{
+    timers.push(setTimeout(()=>spans.forEach((x,j)=>x.className=j<i?'done':j===i?'on':''),t));t+=step;
+    if(withPause&&i===5){
+      const at=t;
+      timers.push(setTimeout(()=>{spans[5].className='done';void meter.offsetWidth;meter.style.transition=reduced?'none':'width 2s linear';meter.style.width='100%';let k=0;const iv=setInterval(()=>{k+=.1;secs.textContent=fmt(Math.min(k,2))+' s';if(k>=2)clearInterval(iv)},100);timers.push(iv)},at));
+      t+=2000;
+    }
+  });
+  timers.push(setTimeout(()=>{spans.forEach(x=>x.className='done');$('#stat').textContent=withPause?'Com pausa: a virada ganha espaço para ser ouvida.':'Sem pausa: a virada passa voando.'},t));
+};
+$('#p0').addEventListener('click',()=>play(false));
+$('#p1').addEventListener('click',()=>play(true));
+spans.forEach(s=>s.className='done');
+
+const para='Na semana passada, eu quase desisti de apresentar o projeto. Eu tinha os dados, tinha os slides, tinha ensaiado. Faltava uma coisa: coragem de ficar em silêncio. Quando enfim parei antes de dizer o número, a sala inteira olhou para mim. E foi ali que eles entenderam.'.split(' ');
+const paraEl=$('#para');
+paraEl.innerHTML=para.map((w,i)=>'<button type="button" data-i="'+i+'">'+w+'</button>').join(' ');
+const pb=$$('#para button');let marks=new Set(store.get('marks',[]));
+const sugg=['ensaiado.','coisa:','dizer','mim.'].map(w=>para.indexOf(w));
+const paint=()=>{pb.forEach((b,i)=>{b.classList.toggle('mk',marks.has(i));b.setAttribute('aria-pressed',String(marks.has(i)))});const n=marks.size;$('#count').textContent=n?n+(n>1?' pausas marcadas':' pausa marcada'):'Nenhuma pausa marcada';store.set('marks',[...marks])};
+pb.forEach((b,i)=>b.addEventListener('click',()=>{marks.has(i)?marks.delete(i):marks.add(i);paint()}));
+$('#clr').addEventListener('click',()=>{marks.clear();pb.forEach(b=>b.classList.remove('hint'));paint()});
+$('#hint').addEventListener('click',()=>{sugg.forEach(i=>pb[i].classList.add('hint'));$('#count').textContent='Sugestão sublinhada: depois de "ensaiado", "coisa", "dizer" e "mim".'});
+paint();
+
+let t0=0,acc=0,raf=0,running=false;const clock=$('#clock'),go=$('#go');
+const frame=()=>{clock.textContent=fmt((acc+performance.now()-t0)/1000);raf=requestAnimationFrame(frame)};
+const verdict=s=>s<22?'Rápido demais. As pausas provavelmente sumiram. Tente de novo, contando "um, dois" em silêncio em cada marca.':s<=35?'No ritmo certo, com espaço para as pausas. Agora tente olhar para a frente durante cada silêncio.':'Mais lento que a meta. Confira se as pausas não viraram hesitações.';
+go.addEventListener('click',()=>{
+  if(running){acc+=performance.now()-t0;cancelAnimationFrame(raf);running=false;go.textContent='Continuar';const s=acc/1000;clock.textContent=fmt(s);$('#verdict').textContent=fmt(s)+' segundos. '+verdict(s)}
+  else{t0=performance.now();running=true;go.textContent='Parar';$('#verdict').textContent='';frame()}
+});
+$('#rst').addEventListener('click',()=>{cancelAnimationFrame(raf);running=false;acc=0;clock.textContent='0,0';go.textContent='Começar';$('#verdict').textContent=''});
+
+const tips={r1:'Seu próximo ajuste: conte "um, dois" em silêncio antes da frase principal.',r2:'Seu próximo ajuste: quando sentir vontade de dizer "é…", feche a boca e respire.',r3:'Seu próximo ajuste: escolha um ponto na lente e volte para ele a cada pausa.'};
+const rub=$('#rub'),rs=store.get('rub',{});
+Object.entries(rs).forEach(([k,v])=>{const el=rub.querySelector('input[name="'+k+'"][value="'+v+'"]');if(el)el.checked=true});
+const score=()=>{const vals={};['r1','r2','r3'].forEach(k=>{const c=rub.querySelector('input[name="'+k+'"]:checked');if(c)vals[k]=+c.value});store.set('rub',vals);const ks=Object.keys(vals);
+  if(ks.length<3){$('#sc').textContent='–';$('#sct').textContent='Marque os três critérios para ver sua nota.';return}
+  const sum=ks.reduce((a,k)=>a+vals[k],0);$('#sc').textContent=sum+' de 6';
+  const low=ks.reduce((a,k)=>vals[k]<vals[a]?k:a,'r1');$('#sct').textContent=sum===6?'Pausa dominada. Leve o desafio para uma plateia de verdade.':tips[low]};
+rub.addEventListener('change',score);rub.addEventListener('submit',e=>e.preventDefault());score();
+
+['m1','m2','sumtxt'].forEach(id=>{const el=document.getElementById(id);el.value=store.get(id,'');el.addEventListener('input',()=>store.set(id,el.value))});
+['m1','m2'].forEach(id=>{const el=document.getElementById(id);const fit=()=>{el.style.width=(Math.max(el.value.length,el.placeholder.length)+2)+'ch'};el.addEventListener('input',fit);fit()});
+$$('.scale label').forEach(l=>{const d=document.createElement('span');d.className='po dots';d.setAttribute('aria-hidden','true');d.innerHTML=Array.from({length:11},(_,i)=>'<i>'+i+'</i>').join('');l.appendChild(d)});
+[['s1','o1'],['s2','o2']].forEach(([s,o])=>{const el=document.getElementById(s),out=document.getElementById(o);el.value=store.get(s,5);out.textContent=el.value;el.addEventListener('input',()=>{out.textContent=el.value;store.set(s,+el.value)})});
+
+$('#cmp').addEventListener('click',e=>{const box=$('#sumbox'),open=!box.hidden;box.hidden=open;e.currentTarget.setAttribute('aria-expanded',String(!open));e.currentTarget.textContent=open?'Comparar com o resumo do livro':'Esconder o resumo do livro'});
+}
+</script>
+</body>
+</html>

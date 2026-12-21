@@ -4,12 +4,15 @@ An interactive ebook from the Express U **Communications Workshop** (Speak, Shar
 Brazilian Portuguese: six chapters in the order of the workshop, with exercises, small games, timers
 and fields to write in.
 
-Live: https://ivanesciuc.github.io/zion/
+Live: https://ivanesciuc.github.io/expressu/
 
 It is a plain web page. There is no server, no account and no cost to the reader: anyone with the
 link can open it on a phone or a computer. What a reader writes stays in their own browser
 (`localStorage`); nothing is sent anywhere. On a phone it can be added to the home screen and opens
 like an app.
+
+Working material from before (a first version, the sample chapter, the research behind the book) is in
+[`extras/`](extras/).
 
 ## The chapters
 

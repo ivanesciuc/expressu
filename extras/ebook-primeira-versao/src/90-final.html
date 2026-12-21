@@ -1,0 +1,130 @@
+<article class="view" id="v-final" data-label="Final · Volte à sua frase">
+<section class="opener" aria-labelledby="h-final">
+  <div class="wrap">
+    <p class="k"><b>Final</b> · depois do capítulo 6</p>
+    <h1 id="h-final" tabindex="-1">Volte à sua frase.</h1>
+    <p class="blede">No começo, você escreveu o que queria mudar até amanhã no fim do dia. Ela está aqui. Depois dela, uma revisão rápida, o cartão de bolso e o caminho para continuar.</p>
+    <ol class="jumps" aria-label="Neste trecho">
+      <li><a href="#h-frase" data-jump="h-frase">O seu compromisso</a></li>
+      <li><a href="#h-mem" data-jump="h-mem">Puxe da memória</a></li>
+      <li><a href="#h-bolso" data-jump="h-bolso">O cartão de bolso</a></li>
+      <li><a href="#h-xu" data-jump="h-xu">Express U</a></li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="h-frase">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="k">Primeiro</p>
+        <h2 id="h-frase">O seu compromisso.</h2>
+        <p class="lede" style="font-size:20px;margin-top:22px">Leia de novo o que você escreveu. Seja honesto com a resposta: o próximo ajuste nasce dela.</p>
+      </div>
+      <div>
+        <p class="backq" id="backq"></p>
+        <p class="flabel" style="margin:22px 0 10px">E então?</p>
+        <div class="row" role="group" aria-label="Como foi" id="didIt">
+          <button class="chip" type="button" data-did="sim">Cumpri</button>
+          <button class="chip" type="button" data-did="parte">Cumpri em parte</button>
+          <button class="chip" type="button" data-did="nao">Ainda não</button>
+        </div>
+        <p class="fb" id="didFb" hidden aria-live="polite"></p>
+        <div class="field" style="margin-top:20px"><label for="nextCommit">O próximo ajuste</label><textarea id="nextCommit" data-save="nextCommit" placeholder="Até o fim desta semana, eu vou…" style="min-height:96px"></textarea></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section aria-labelledby="h-mem">
+    <div class="split" style="margin-bottom:36px">
+      <div><p class="k">Revisão · <b>5 min</b></p><h2 id="h-mem">Puxe da memória.</h2></div>
+      <p class="lede" style="font-size:20px">Responda de cabeça antes de tocar. Tentar lembrar fixa mais do que reler.</p>
+    </div>
+    <div class="cards" id="recallCards"></div>
+  </section>
+</div>
+
+<section class="sage" aria-labelledby="h-bolso">
+  <div class="wrap">
+    <p class="k">Para usar antes de cada fala</p>
+    <h2 id="h-bolso">O cartão de bolso.</h2>
+    <div class="pocket">
+      <h3>Antes de subir</h3>
+      <p class="small" style="color:var(--onDeepMut);position:relative;margin:0">Marque o que já está pronto. Fica salvo neste aparelho.</p>
+      <div class="cols">
+        <div>
+          <h4>Speak · quem fala</h4>
+          <ul class="checks">
+            <li><label><input type="checkbox" data-save="pk1"><span>Sei para quem é e do que essas pessoas precisam.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk2"><span>Eu vivo o que vou dizer.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk3"><span>Vou entrar confiante, sem arrogância.</span></label></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Share · o que digo</h4>
+          <ul class="checks">
+            <li><label><input type="checkbox" data-save="pk4"><span>Tenho um destino em uma frase.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk5"><span>Cortei o que não é essencial.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk6"><span>Tenho uma história que traduz o princípio.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk7"><span>Vou contar do tamanho que foi.</span></label></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect · com quem</h4>
+          <ul class="checks">
+            <li><label><input type="checkbox" data-save="pk8"><span>Olhar, amar, falar.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk9"><span>3 segundos por pessoa, quadrante por quadrante.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk10"><span>Mover, parar, base.</span></label></li>
+            <li><label><input type="checkbox" data-save="pk11"><span>Respirar no ritmo do passo.</span></label></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<figure style="margin:0;position:relative">
+  <img src="img/caminho.webp" width="1440" height="960" alt="Estrada de terra atravessando uma floresta iluminada pelo sol do fim da tarde." loading="lazy" style="width:100%;height:clamp(300px,52vh,560px);object-fit:cover">
+  <figcaption class="wrap" style="position:absolute;left:0;right:0;bottom:22px;margin:0;max-width:none"><span style="display:inline-block;background:rgba(1,51,39,.74);color:#eef6f0;font:600 15px/1.3 var(--sans);padding:12px 16px;border-radius:999px">O caminho continua na próxima fala.</span></figcaption>
+</figure>
+
+<div class="wrap">
+  <section aria-labelledby="h-xu">
+    <div class="about">
+      <svg class="logo" viewBox="{{LOGO_VB0}}" role="img" aria-label="Express U"><use href="#xu"/></svg>
+      <div>
+        <p class="k">Sobre</p>
+        <h2 id="h-xu">Express U</h2>
+        <p class="lede" style="font-size:21px">Speak · Share · Connect.</p>
+        <p>Este ebook nasceu do Communications Workshop da Express U, conduzido por Paulo Leal. Para continuar aprendendo, acompanhe a Express U.</p>
+        <div class="people" style="margin:28px 0">
+          <div class="person"><img src="img/paulo-leal.webp" width="390" height="619" alt="Paulo Leal." loading="lazy" style="object-position:50% 18%"><div><b>Paulo Leal</b><small>Founder &amp; CEO</small></div></div>
+          <div class="person"><img src="img/grazie-schmitt.webp" width="765" height="900" alt="Grazie Schmitt." loading="lazy" style="object-position:40% 30%"><div><b>Grazie Schmitt</b><small>Founder &amp; COO</small></div></div>
+        </div>
+        <a class="btn solid" href="https://www.instagram.com/expressu.me/" target="_blank" rel="noopener">@expressu.me no Instagram</a>
+      </div>
+    </div>
+    <span class="endmark" data-for="final"></span>
+  </section>
+</div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Comunicar é servir</h3>
+      <p>Conteúdo baseado no Communications Workshop da Express U, conduzido por Paulo Leal, a partir das anotações de um participante. Alguns exercícios e exemplos foram criados para esta edição e estão indicados no texto.</p>
+    </div>
+    <div>
+      <h3>Textos bíblicos</h3>
+      <p>Bíblia Sagrada, Nova Versão Internacional®, NVI®. Copyright © 1993, 2000 Biblica, Inc.® Usado com permissão. Todos os direitos reservados.</p>
+    </div>
+    <div>
+      <h3>Fotos</h3>
+      <p>Fotos reais em domínio público (CC0), via Openverse: sserrano2005, Christina Morillo, Faisal Ahammad, Chetan Vaghela, annezazu, Roy Tanck, Guste Cibulskyte (WordPress Photos e StockSnap) e rawpixel. Foto do lutador: Unsplash. Fotos de Paulo Leal e Grazie Schmitt: Express U.</p>
+    </div>
+  </div>
+</footer>

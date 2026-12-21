@@ -1,0 +1,105 @@
+<article class="view" id="v-cap4" data-label="Capítulo 4 · O Desafio dos 2 Minutos">
+<section class="opener" data-n="4" aria-labelledby="h-cap4">
+  <div class="wrap">
+    <p class="k"><b>Capítulo 4</b> de 6 · prática em dupla</p>
+    <h1 id="h-cap4" tabindex="-1">O Desafio dos 2&nbsp;Minutos</h1>
+    <p class="blede">A primeira prática do workshop. Uma história sua, contada em 2 minutos, com os 3&nbsp;As. Quem ouve, observa. Depois, vocês trocam.</p>
+    <ol class="jumps" aria-label="Neste trecho">
+      <li><a href="#h-2min" data-jump="h-2min">Como funciona</a></li>
+      <li><a href="#prompts" data-jump="prompts">Escolha a história</a></li>
+      <li><a href="#cron" data-jump="cron">O cronômetro</a></li>
+      <li><a href="#ficha" data-jump="ficha">A ficha de quem observa</a></li>
+    </ol>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="chero sub" aria-label="Sobre este trecho">
+    <div>
+      <div class="meta">
+        <span><b>15 min</b>em dupla</span>
+        <span><b>2 min</b>por pessoa</span>
+        <span><b>1</b>ficha de observação</span>
+      </div>
+      <p class="k">Ao final do capítulo, você vai conseguir</p>
+      <ul class="goals" aria-label="Ao final do capítulo, você vai conseguir">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Contar uma história sua em 2 minutos, sem ler.</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Aplicar os 3&nbsp;As enquanto conta.</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Observar o outro e devolver o que funcionou e um ajuste.</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/conversa.webp" width="960" height="640" alt="Duas mulheres conversam numa mesa redonda perto da janela: uma fala gesticulando, a outra escuta com atenção." loading="lazy">
+      <figcaption>Um conta, o outro observa. Depois, trocam de lugar.</figcaption>
+    </figure>
+  </section>
+</div>
+
+<section aria-labelledby="h-2min" style="padding-top:0">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="k">Como funciona · <b>em dupla · 15 min</b></p>
+        <h2 id="h-2min">Um conta. O outro observa.</h2>
+        <p>No workshop, esta foi a primeira prática do dia. Ela junta os dois capítulos anteriores: uma história, contada com os 3&nbsp;As.</p>
+        <ol class="stepsn">
+          <li><span><b>Formem duplas.</b> Decidam quem conta primeiro.</span></li>
+          <li><span><b>Conte uma história de 2 minutos</b> em que você esteja envolvido. Use o cronômetro.</span></li>
+          <li><span><b>Quem ouve, observa os 3&nbsp;As</b> e marca o que viu na ficha.</span></li>
+          <li><span><b>Troquem de lugar</b> e repitam.</span></li>
+          <li><span><b>Conversem:</b> o que funcionou e qual é um ajuste para cada um.</span></li>
+        </ol>
+        <p class="small" style="margin-top:24px">Sem ideia de história? Toque numa sugestão:</p>
+        <div class="row" id="prompts">
+          <button class="chip" type="button">Um erro que me ensinou algo</button>
+          <button class="chip" type="button">Uma pessoa que mudou meu jeito de ver</button>
+          <button class="chip" type="button">Um dia em que eu quase desisti</button>
+          <button class="chip" type="button">A primeira vez que falei em público</button>
+        </div>
+        <p class="fb" id="promptTxt" hidden aria-live="polite"></p>
+      </div>
+      <div style="display:grid;gap:16px">
+        <div class="timer2" id="cron">
+          <svg class="ring" id="ring2" viewBox="0 0 200 200" role="img" aria-label="Cronômetro de 2 minutos">
+            <circle class="bg" cx="100" cy="100" r="88" fill="none" stroke-width="12"/>
+            <circle class="fg" id="ring2fg" cx="100" cy="100" r="88" fill="none" stroke-width="12" stroke-linecap="round" stroke-dasharray="552.9" stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
+            <text id="ring2t" x="100" y="114" text-anchor="middle">2:00</text>
+          </svg>
+          <div>
+            <p class="small" style="margin:0 0 6px">Cronômetro da história</p>
+            <p id="t2msg" style="font:500 17px/1.45 var(--sans);margin:0 0 16px" aria-live="polite">Toque em começar quando a primeira pessoa abrir a boca.</p>
+            <div class="row"><button class="btn solid" type="button" id="t2go">Começar</button><button class="btn" type="button" id="t2rst">Zerar</button></div>
+          </div>
+        </div>
+        <div class="lab" id="ficha">
+          <p class="lk"><svg aria-hidden="true"><use href="#i-pair"/></svg>Ficha de quem observa</p>
+          <div class="obs">
+            <fieldset><legend>Atenção</legend><ul class="checks"><li><label><input type="checkbox" data-save="ob1"><span>Olhou nos meus olhos</span></label></li><li><label><input type="checkbox" data-save="ob2"><span>Falou para mim, não para o chão</span></label></li></ul></fieldset>
+            <fieldset><legend>Atitude</legend><ul class="checks"><li><label><input type="checkbox" data-save="ob3"><span>Postura confiante, sem se encolher ou se exibir</span></label></li><li><label><input type="checkbox" data-save="ob4"><span>Movimento com base, sem ruído</span></label></li></ul></fieldset>
+            <fieldset><legend>Acreditar</legend><ul class="checks"><li><label><input type="checkbox" data-save="ob5"><span>Deu para sentir que é verdade para ele</span></label></li><li><label><input type="checkbox" data-save="ob6"><span>Contou do tamanho que foi</span></label></li></ul></fieldset>
+          </div>
+          <div class="split even" style="margin-top:18px;gap:14px">
+            <div class="field" style="margin:0"><label for="ob7">O que funcionou</label><textarea id="ob7" data-save="ob7" style="min-height:90px"></textarea></div>
+            <div class="field" style="margin:0"><label for="ob8">Um ajuste</label><textarea id="ob8" data-save="ob8" style="min-height:90px"></textarea></div>
+          </div>
+          <button class="linkbtn" type="button" id="obClear">Limpar a ficha para a próxima pessoa</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="endcap" aria-labelledby="h-r4">
+  <div class="wrap">
+    <p class="k">Em resumo</p>
+    <h2 id="h-r4">Leve daqui.</h2>
+    <ol class="recap">
+      <li>Uma história sua, de 2 minutos, em que você esteja envolvido.</li>
+      <li>Enquanto conta, os 3&nbsp;As: atenção em quem ouve, atitude confiante e convicção.</li>
+      <li>Quem observa devolve duas coisas: o que funcionou e um ajuste. Depois, troquem de lugar.</li>
+    </ol>
+    <a href="#v-cap5" class="next" data-go="cap5"><div><span>Próximo · Capítulo 5</span><b>Os 4&nbsp;Cs da Comunicação</b></div><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <span class="endmark" data-for="cap4"></span>
+  </div>
+</section>
+</article>

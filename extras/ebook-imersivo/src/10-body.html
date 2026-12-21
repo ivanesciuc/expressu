@@ -1,0 +1,45 @@
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="xu" viewBox="{{LOGO_VIEWBOX}}"><path fill="currentColor" fill-rule="evenodd" d="{{LOGO_PATH}}"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-on" viewBox="0 0 24 24"><path d="M4 9.5v5h4l5 4v-13l-5 4H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-off" viewBox="0 0 24 24"><path d="M4 9.5v5h4l5 4v-13l-5 4H4z" fill="currentColor"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+<noscript><div>Esta experiência precisa de JavaScript para funcionar. Abra pelo link, direto no navegador.</div></noscript>
+
+<div id="ph" aria-hidden="true"><div class="pw"><div class="pi"></div></div><div class="pw"><div class="pi"></div></div></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+
+<header id="top">
+  <a class="brand" href="#abertura" id="home" aria-label="Voltar ao início"><svg viewBox="{{LOGO_VB0}}" aria-hidden="true"><use href="#xu"/></svg><span id="where"></span></a>
+  <button class="rb" type="button" id="snd" aria-pressed="false" aria-label="Ligar o som"><svg aria-hidden="true"><use href="#i-off"/></svg></button>
+  <button class="rb" type="button" id="menuBtn" aria-haspopup="dialog" aria-controls="menu" aria-label="Abrir o mapa das cenas"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+</header>
+<div id="bar"><i></i></div>
+
+<main id="ui"><section class="beat c" id="beat" aria-live="polite"></section></main>
+
+<nav id="ctrl" aria-label="Navegação">
+  <div id="hint"></div>
+  <div class="cbtns">
+    <button class="rb" type="button" id="back" aria-label="Voltar"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button type="button" id="next"><span id="nextL">Continuar</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </div>
+</nav>
+
+<button type="button" id="orb" aria-label="Ver a sua frase" aria-expanded="false"></button>
+<div id="orbPop" hidden><p class="k" style="margin:0">A sua frase, guardada na luz</p><p id="orbTxt"></p></div>
+
+<div id="menu" role="dialog" aria-modal="true" aria-labelledby="menuT" aria-hidden="true">
+  <div class="mh"><h2 id="menuT" style="margin:0">As paradas</h2><button class="rb" type="button" id="menuX" aria-label="Fechar o mapa"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <ol id="menuL"></ol>
+  <div class="mf"><span>Suas respostas ficam só neste aparelho.</span><button class="link" type="button" id="restart">Recomeçar do início</button></div>
+</div>
+
+<script>
+{
+'use strict';
