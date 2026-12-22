@@ -10,6 +10,14 @@ const store={
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const lerp=(a,b,t)=>a+(b-a)*t, clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const SVGNS='http://www.w3.org/2000/svg';
+
+/* imagem que falhou ao carregar (rede instável, site sendo atualizado): tenta de novo, até 2 vezes */
+document.addEventListener('error',e=>{
+  const im=e.target;if(!(im instanceof HTMLImageElement))return;
+  const n=+(im.dataset.retry||0);if(n>=2)return;
+  im.dataset.retry=n+1;
+  setTimeout(()=>{im.src=im.getAttribute('src').split('?')[0]+'?r='+(n+1)+'-'+Date.now()},1200*(n+1));
+},true);
 const mk=(tag,attrs,parent)=>{const e=document.createElementNS(SVGNS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e};
 const hhmm=d=>d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
 const ddmm=d=>d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
@@ -511,10 +519,18 @@ $('#wellEx').addEventListener('click',e=>{ex.hidden=!ex.hidden;e.currentTarget.s
 
 /* calculadora */
 {
+const cOut=$('#cOut');
+/* o número cabe sempre na caixa: começa no tamanho do CSS e diminui só o necessário */
+function fit(){
+  cOut.style.fontSize='';const w=cOut.clientWidth;if(!w)return;
+  const s=cOut.scrollWidth;if(s>w)cOut.style.fontSize=Math.max(18,Math.floor(parseFloat(getComputedStyle(cOut).fontSize)*w/s*.98))+'px';
+}
+if(window.ResizeObserver)new ResizeObserver(fit).observe(cOut.parentElement);else addEventListener('resize',fit);
 function calc(){
   const p=Math.max(0,+$('#cP').value||0),m=Math.max(0,+$('#cM').value||0),v=Math.max(0,+$('#cV').value||0);
   $('#cOut').textContent='R$ '+Math.round(p*m/60*v).toLocaleString('pt-BR');
   const h=p*m/60;$('#cHrs').textContent=h>=1?'e '+(Math.round(h*10)/10).toLocaleString('pt-BR')+' horas de vida, somadas':'e '+Math.round(p*m)+' minutos de vida, somados';
+  fit();
 }
 ['cP','cM','cV'].forEach(k=>onSave(k,calc));calc();
 }
