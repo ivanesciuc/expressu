@@ -11,5 +11,8 @@ ebook publicado; fica aqui para consulta.
   aprendizagem, referências interativas, ferramentas de produção, livros de oratória e de
   storytelling).
 
-Como o repositório é público, estes arquivos também ficam acessíveis pelo site, em
-`ivanesciuc.github.io/expressu/extras/`.
+Como o repositório é público, as três versões também abrem pelo site:
+
+- https://ivanesciuc.github.io/expressu/extras/ebook-primeira-versao/
+- https://ivanesciuc.github.io/expressu/extras/ebook-imersivo/
+- https://ivanesciuc.github.io/expressu/extras/ebook-amostra/
